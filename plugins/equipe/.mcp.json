@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hyperframes": { "type": "http", "url": "https://mcp.heygen.com/mcp/hyperframes" },
+    "lovable": { "type": "http", "url": "https://mcp.lovable.dev" },
+    "elevenlabs": { "type": "http", "url": "https://api.elevenlabs.io/v1/mcp" }
+  }
+}

@@ -1,0 +1,20 @@
+# equipe-ia
+
+Uma equipe de agentes para criadores de conteúdo e mentores, para usar no Claude.
+
+Cada cargo é uma skill: **Braço direito, Estrategista de conteúdo, Copywriter, Editor de vídeo, Designer, Web designer, Gestor de tráfego, Atendimento e vendas, Gestora de mentorias e Gerente da loja**. Todos trabalham a partir de um **caderno** (um repositório privado no GitHub da própria pessoa, com quem ela é, o negócio, a marca e o contrato de cada cargo), então a memória é dela e vai junto se um dia trocar de IA.
+
+## Instalar
+
+1. No Claude, abra **Personalizar › Plugins › Adicionar marketplace** e cole: `https://github.com/evertoncherman/equipe-ia`
+2. Instale o plugin **equipe**.
+3. Na aba **Conectores** do plugin, conecte o que for usar: HyperFrames (vídeo, conta HeyGen), Lovable (páginas) e ElevenLabs (voz).
+4. Numa conversa nova, cole a mensagem de configuração. O Claude cuida do resto.
+
+## O que tem aqui
+
+- `plugins/equipe/skills/configurar/`: o roteiro da configuração e o modelo do caderno (`template/`).
+- `plugins/equipe/skills/<cargo>/`: o método de trabalho de cada cargo.
+- `plugins/equipe/skills/contratar/`: para criar um cargo novo, que ainda não existe aqui.
+
+Nada aqui é pessoal: os dados de cada pessoa ficam só no caderno privado dela.

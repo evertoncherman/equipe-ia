@@ -1,0 +1,12 @@
+{
+  "name": "equipe-ia",
+  "owner": { "name": "Everton" },
+  "metadata": { "description": "Uma equipe de agentes para criadores e mentores: braço direito, conteúdo, copy, vídeo, design, páginas, tráfego, atendimento e mentorias." },
+  "plugins": [
+    {
+      "name": "equipe",
+      "source": "./plugins/equipe",
+      "description": "Os cargos da equipe (cada um é uma skill), a configuração do caderno e os conectores de vídeo, voz e páginas."
+    }
+  ]
+}

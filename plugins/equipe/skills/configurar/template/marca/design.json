@@ -1,0 +1,15 @@
+{
+  "atualizado": "AAAA-MM-DD",
+  "cores": {
+    "principal": "#000000",
+    "apoio": "#000000",
+    "destaque": "#000000",
+    "fundo": "#FFFFFF",
+    "texto": "#111111"
+  },
+  "fontes": { "titulos": "", "texto": "" },
+  "raio_dos_cantos": "16px",
+  "legenda_video": { "fonte": "", "cor": "#FFFFFF", "destaque": "#000000", "posicao": "terço inferior" },
+  "logo": { "arquivo_no_drive": "", "observacao": "" },
+  "nunca_usar": []
+}

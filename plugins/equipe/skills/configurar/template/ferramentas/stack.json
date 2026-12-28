@@ -1,0 +1,20 @@
+{
+  "atualizado": "AAAA-MM-DD",
+  "ferramentas": [
+    { "nome": "Claude Pro", "papel": "IA principal", "acesso": "—", "status": "ok" },
+    { "nome": "Claude Duet", "papel": "Assistente no celular", "acesso": "app", "status": "" },
+    { "nome": "GitHub", "papel": "Caderno (memória)", "acesso": "conector", "status": "" },
+    { "nome": "Gmail", "papel": "E-mail", "acesso": "conector", "status": "" },
+    { "nome": "Google Agenda", "papel": "Agenda", "acesso": "conector", "status": "" },
+    { "nome": "Google Drive", "papel": "Arquivos pesados e entregas", "acesso": "conector", "status": "" },
+    { "nome": "Granola", "papel": "Grava e resume reuniões", "acesso": "conector + app no computador", "status": "" },
+    { "nome": "Canva", "papel": "Artes", "acesso": "conector", "status": "" },
+    { "nome": "HyperFrames (HeyGen)", "papel": "Edição e montagem de vídeo", "acesso": "conector (plugin equipe)", "status": "" },
+    { "nome": "ElevenLabs", "papel": "Voz e transcrição", "acesso": "conector (plugin equipe)", "status": "" },
+    { "nome": "Lovable", "papel": "Páginas e quizzes", "acesso": "conector (plugin equipe)", "status": "" },
+    { "nome": "Claude no Chrome", "papel": "Ferramentas sem conector", "acesso": "extensão", "status": "" },
+    { "nome": "Instagram", "papel": "Conteúdo", "acesso": "navegador", "status": "" },
+    { "nome": "Lastlink", "papel": "Checkout e área de membros", "acesso": "navegador", "status": "" },
+    { "nome": "Meta Ads", "papel": "Anúncios", "acesso": "conector personalizado (opcional)", "status": "" }
+  ]
+}
