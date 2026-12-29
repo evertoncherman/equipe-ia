@@ -6,19 +6,22 @@ Cada cargo é uma skill: **Braço direito, Estrategista de conteúdo, Copywriter
 
 ## Como a equipe conversa
 
-- **Duet / chat:** a pessoa fala com o Braço direito, que chama o cargo certo.
+- **O Duet é o Braço direito.** Não são duas coisas: o Claude Duet é o app em que a pessoa fala, e o cargo Braço direito é o jeito de trabalhar que ele segue. Ele chama o cargo certo.
 - **Correio (e-mail):** porta de entrada do que vem de fora (Muse no WhatsApp, vendas, leads, notas do Granola). Endereço `+claude` da própria pessoa; só ela dá ordens.
 - **Quadro (issues do GitHub):** onde os cargos passam tarefas entre si e onde fica o que espera aprovação. Mora no próprio brain privado, então só a pessoa e as IAs dela abrem tarefas. Regras em `template/ferramentas/quadro.md`.
 
 ## Instalar
 
+Vai configurar a sua IA? Siga o **[Comece aqui](COMECE-AQUI.md)**. Só o plugin:
+
 1. No Claude, abra **Personalizar › Plugins › Adicionar marketplace** e cole: `https://github.com/evertoncherman/equipe-ia`
 2. Instale o plugin **equipe**.
 3. Na aba **Conectores** do plugin, conecte o que for usar: HyperFrames (vídeo, conta HeyGen), Lovable (páginas) e ElevenLabs (voz).
-4. Numa conversa nova, cole a mensagem de configuração. O Claude cuida do resto.
+4. Numa conversa nova, cole a mensagem de configuração que você recebeu. O Claude cuida do resto.
 
 ## O que tem aqui
 
+- `COMECE-AQUI.md`: os 5 passos para a pessoa e o roteiro para o Claude.
 - `plugins/equipe/skills/configurar/`: o roteiro da configuração e o modelo do brain (`template/`).
 - `plugins/equipe/skills/<cargo>/`: o método de trabalho de cada cargo.
 - `plugins/equipe/skills/contratar/`: para criar um cargo novo, que ainda não existe aqui.

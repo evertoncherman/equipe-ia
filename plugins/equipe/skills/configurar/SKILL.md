@@ -51,7 +51,7 @@ A pessoa não é técnica. **Tudo o que for técnico é com você**: ela só cli
       - A fonte da verdade continua no brain: mudou a marca, atualize o brain e gere a skill de novo.
    3. Preencha a linha "Claude" da tabela "Onde a marca mora" em `marca/design.md`. Canva e Lovable recebem a marca depois, quando forem ligados.
    - Commit: "design system".
-5. **Claude Duet no celular:** entrar com a mesma conta e **permitir notificações**.
+5. **Claude Duet no celular:** entrar com a mesma conta e **permitir notificações**. Explique em uma frase: "o Duet é o seu Braço direito; é com ele que você fala no dia a dia".
 6. Grave em `ferramentas/stack.json` o que ficou ligado e o que ficou para depois.
 
 ## Parte 2: mostrar o dia a dia
@@ -81,11 +81,11 @@ Se ela quiser entender o que existe por trás, explique em uma tabela. Um agente
 Mudar depois também é só falar: "a partir de agora, o resumo é às 9h" ou "pausa o Designer".
 
 ## Parte 4: criar os 3 primeiros agentes
-1. Recomende 3 cargos: sempre o **Braço direito** e mais os 2 que aliviam o que a pessoa disse que mais toma tempo. A ficha pode trazer uma sugestão ou um contrato de rascunho; confirme com ela.
+1. São 3 agentes: o **Braço direito, que é o próprio Duet** (não crie outro agente para isso: o contrato e o método só dizem ao Duet como trabalhar para esta pessoa), e mais os 2 que aliviam o que a pessoa disse que mais toma tempo. A ficha pode trazer uma sugestão ou um contrato de rascunho; confirme com ela.
 2. Para cada cargo:
    - Pasta `equipe/<cargo>/` com `metodo.md` (cópia da skill, sem o cabeçalho) e `contrato.md` (de `equipe/_modelo-contrato.md`).
    - Feche com a pessoa as 3 decisões que só ela toma: o horário da rotina, o que pede aprovação e o que nunca faz.
-   - **Crie a rotina** e anote em `rotinas.md`.
+   - **Crie a rotina** e anote em `rotinas.md`. O resumo da manhã é o do próprio Duet, ajustado ao horário e ao conteúdo que a pessoa quer: não crie um segundo resumo.
    - **Faça a primeira entrega real agora.** É o momento "uau": capriche.
 3. No Duet, apresente a equipe com uma mensagem curta para a pessoa colar: "Você é o meu Braço direito. A minha equipe e as regras estão no meu brain (`<repo>`): leia `AGENTS.md` e `equipe/`. Chame o cargo certo para cada pedido. Quando eu falar uma demanda nova, decida se um cargo já faz, se atualiza um ou se contrata um novo (skill contratar), me confirme em uma frase e organize a equipe. O que for importante, grave no brain."
 4. Atualize `equipe/README.md`. Commit: "contrata <cargos>".

@@ -8,7 +8,7 @@ Cada cargo é um agente "contratado". Cada um tem uma pasta aqui com dois arquiv
 - `metodo.md`: como esse profissional trabalha (vem da skill do cargo no plugin `equipe`; o Braço direito atualiza quando o plugin muda).
 - `contrato.md`: o que {{NOME}} quer dele, rotinas, alçadas, preferências e aprendizados.
 
-O Braço direito é a porta de entrada (no Duet ou no chat) e chama os outros. Também dá para chamar direto: "editor, corta esse vídeo".
+O Braço direito é o próprio Claude Duet: a porta de entrada, que chama os outros. No chat do Claude, vale o mesmo método. Também dá para chamar direto: "editor, corta esse vídeo".
 
 | Cargo | Status | Pasta | Rotinas |
 |---|---|---|---|
