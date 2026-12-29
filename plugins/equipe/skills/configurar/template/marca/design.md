@@ -17,7 +17,7 @@ Fonte única da identidade visual. Os valores exatos estão em `marca/design.jso
 ## Onde a marca mora (o Claude mantém tudo igual a este arquivo)
 | Ferramenta | Como recebe | Atualizado em |
 |---|---|---|
-| Claude | Este caderno | |
+| Claude | Skill pessoal `marca-{{NOME}}` (gerada a partir deste arquivo) | |
 | Canva | Kit de marca | |
 | Lovable | Conhecimento do projeto | |
 | ElevenLabs | Voz escolhida (ver `voz-falada.json`) | |

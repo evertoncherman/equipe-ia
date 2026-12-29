@@ -21,7 +21,7 @@ Antes de fechar, diga em 3 linhas:
 - O que precisa de uma ferramenta ou conexão a mais (e já guie a conexão).
 - O que ainda é melhor um humano fazer (ex.: gravar, aparecer em vídeo, decisões de dinheiro).
 
-## 3. Escrever no caderno
+## 3. Escrever no brain
 1. Pasta `equipe/<cargo>/` (minúsculas com hífen).
 2. `metodo.md`: se o cargo existe no plugin, copie a skill (sem o cabeçalho YAML). Se é novo, escreva no mesmo formato: missão, antes de começar, rotinas, sob demanda, como trabalha (com checklist de qualidade), ferramentas, alçadas, onde entrega, com quem passa a bola.
 3. `contrato.md`: a partir de `equipe/_modelo-contrato.md`, com o que a pessoa respondeu.

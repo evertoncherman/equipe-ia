@@ -3,7 +3,7 @@
   "ferramentas": [
     { "nome": "Claude Pro", "papel": "IA principal", "acesso": "—", "status": "ok" },
     { "nome": "Claude Duet", "papel": "Assistente no celular", "acesso": "app", "status": "" },
-    { "nome": "GitHub", "papel": "Caderno (memória)", "acesso": "conector", "status": "" },
+    { "nome": "GitHub", "papel": "Brain (memória)", "acesso": "conector", "status": "" },
     { "nome": "Gmail", "papel": "E-mail", "acesso": "conector", "status": "" },
     { "nome": "Google Agenda", "papel": "Agenda", "acesso": "conector", "status": "" },
     { "nome": "Google Drive", "papel": "Arquivos pesados e entregas", "acesso": "conector", "status": "" },

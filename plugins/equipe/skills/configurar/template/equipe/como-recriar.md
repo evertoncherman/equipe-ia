@@ -4,7 +4,7 @@ atualizado: AAAA-MM-DD
 ---
 # Como recriar esta equipe em outra IA
 
-Tudo o que a equipe precisa está neste caderno. Para montar em outra IA (Muse, ChatGPT, Gemini ou um Claude novo):
+Tudo o que a equipe precisa está neste brain. Para montar em outra IA (Muse, ChatGPT, Gemini ou um Claude novo):
 
 1. Dê à IA acesso a este repositório (conector GitHub) ou envie os arquivos.
 2. Peça para a pessoa ler, nesta ordem: `AGENTS.md`, `eu/`, `negocio/`, `marca/`.
