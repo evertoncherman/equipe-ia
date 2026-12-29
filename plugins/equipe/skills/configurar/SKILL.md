@@ -61,17 +61,24 @@ Mostre, com os dados reais da pessoa, como vai ser uma manhã:
 3. **Uma aprovação:** um rascunho de e-mail que só sai com o "pode mandar" dela.
 4. Diga a regra do dia a dia: "fale comigo como falaria com uma pessoa. Pedido rápido, no Duet. Trabalho maior, aqui no Claude."
 
-## Parte 3: ensinar a criar um agente
-Explique com um exemplo do negócio dela. Um agente ("cargo") tem 4 peças:
+## Parte 3: ensinar a criar um agente (é só falar)
+A regra que a pessoa precisa lembrar: **"é só falar a demanda para o Duet"**. Ela não cria agente: ela conta o que precisa, e o Braço direito decide se um agente da equipe já faz, se atualiza um ou se contrata um novo, e confirma em uma frase.
+
+Mostre ao vivo, com uma demanda real dela:
+1. A pessoa fala (de preferência por áudio no Duet): "toda segunda eu quero saber quantos seguidores ganhei e qual post foi melhor".
+2. O Braço direito responde em uma frase: "Vou pôr isso com a Estrategista: toda segunda às 10h. Pode ser?"
+3. Ela diz "pode". Pronto: o contrato e a rotina estão feitos e gravados no brain.
+
+Se ela quiser entender o que existe por trás, explique em uma tabela. Um agente tem 4 peças:
 
 | Peça | Analogia | Onde fica |
 |---|---|---|
-| **Método** | A formação do profissional | Skill do plugin `equipe` (se existir) e cópia em `equipe/<cargo>/metodo.md` |
-| **Contrato** | O que você combinou com ele: missão, o que faz sozinho, o que pede antes, o que nunca faz | `equipe/<cargo>/contrato.md` |
-| **Rotina** | O horário de trabalho dele | Tarefa agendada ou rotina do Duet, anotada em `rotinas.md` |
+| **Método** | A formação do profissional | Skill do plugin `equipe` e cópia em `equipe/<cargo>/metodo.md` |
+| **Contrato** | O que foi combinado: missão, o que faz sozinho, o que pede antes, o que nunca faz | `equipe/<cargo>/contrato.md` |
+| **Rotina** | O horário de trabalho | Tarefa agendada ou rotina do Duet, anotada em `rotinas.md` |
 | **Acessos** | O crachá | Conectores |
 
-Mostre como pedir um novo: "quero contratar um ..." (a skill `contratar` faz 4 perguntas e monta as 4 peças). Mostre também como mudar uma regra depois: "a partir de agora, o resumo é às 9h".
+Mudar depois também é só falar: "a partir de agora, o resumo é às 9h" ou "pausa o Designer".
 
 ## Parte 4: criar os 3 primeiros agentes
 1. Recomende 3 cargos: sempre o **Braço direito** e mais os 2 que aliviam o que a pessoa disse que mais toma tempo. A ficha pode trazer uma sugestão ou um contrato de rascunho; confirme com ela.
@@ -80,7 +87,7 @@ Mostre como pedir um novo: "quero contratar um ..." (a skill `contratar` faz 4 p
    - Feche com a pessoa as 3 decisões que só ela toma: o horário da rotina, o que pede aprovação e o que nunca faz.
    - **Crie a rotina** e anote em `rotinas.md`.
    - **Faça a primeira entrega real agora.** É o momento "uau": capriche.
-3. No Duet, apresente a equipe com uma mensagem curta para a pessoa colar: "Você é o meu Braço direito. A minha equipe e as regras estão no meu brain (`<repo>`): leia `AGENTS.md` e `equipe/`. Chame o cargo certo para cada pedido. O que for importante, grave no brain."
+3. No Duet, apresente a equipe com uma mensagem curta para a pessoa colar: "Você é o meu Braço direito. A minha equipe e as regras estão no meu brain (`<repo>`): leia `AGENTS.md` e `equipe/`. Chame o cargo certo para cada pedido. Quando eu falar uma demanda nova, decida se um cargo já faz, se atualiza um ou se contrata um novo (skill contratar), me confirme em uma frase e organize a equipe. O que for importante, grave no brain."
 4. Atualize `equipe/README.md`. Commit: "contrata <cargos>".
 
 ## Fechar

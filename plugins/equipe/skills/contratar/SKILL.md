@@ -7,16 +7,18 @@ description: Contrata um cargo para a equipe de IA da pessoa, como numa contrata
 
 A pessoa está "contratando" um profissional. Conduza como uma conversa de contratação: curta, prática, em linguagem de gente.
 
-## 1. Entender a vaga (no máximo 2 rodadas de perguntas)
-- O que esse profissional faria por você? Me dá 3 exemplos de tarefas reais.
-- Com que frequência? Tem algo que ele deveria fazer sozinho, sem você pedir?
-- O que ele **nunca** pode fazer sem te perguntar?
-- Hoje alguém faz isso (você, um freelancer)? Quanto tempo leva ou quanto custa?
+## 1. Entender a vaga (o mínimo de perguntas)
+Normalmente quem chama esta skill é o **Braço direito**, a partir de uma demanda que a pessoa falou ("preciso que alguém..."). **Deduza** o máximo:
+- **Tarefas e frequência:** saem da própria demanda e do brain.
+- **Alçadas:** use o padrão seguro. Faz sozinho o que é rascunho, análise ou arquivo novo; pede aprovação para enviar, publicar, gastar ou apagar.
+- **Horário de rotina:** use `eu/agenda.md`.
 
-Se já existe uma skill do cargo no plugin `equipe`, use-a como base e pergunte só o que for específico desta pessoa.
+Pergunte **no máximo uma coisa**, e só se não der para deduzir (ex.: "pode gastar até quanto por dia?"). Depois confirme tudo numa frase só.
+
+Se já existe uma skill do cargo no plugin `equipe`, use-a como base. Se a demanda cabe num cargo já contratado, **não contrate**: atualize o contrato dele.
 
 ## 2. Ser honesto sobre o que dá e o que não dá
-Antes de fechar, diga em 3 linhas:
+Se houver limite importante, diga em até 3 linhas, junto com a confirmação:
 - O que você consegue fazer bem neste cargo.
 - O que precisa de uma ferramenta ou conexão a mais (e já guie a conexão).
 - O que ainda é melhor um humano fazer (ex.: gravar, aparecer em vídeo, decisões de dinheiro).
@@ -30,7 +32,10 @@ Antes de fechar, diga em 3 linhas:
 6. Commit: "contrata <cargo>".
 
 ## 4. Primeiro dia
-Faça na hora uma primeira entrega real e pequena, para a pessoa ver o cargo funcionando.
+Faça na hora uma primeira entrega real e pequena, para a pessoa ver o cargo funcionando. Avise em uma linha: "✅ <Cargo> contratado. Primeira entrega: ...".
+
+## Atualizar um cargo (o caso mais comum)
+Nova tarefa, rotina ou regra para um cargo que já existe: edite o `contrato.md` dele (com data), ajuste ou crie a rotina, atualize `equipe/README.md` e faça o commit "atualiza <cargo>: <o quê>".
 
 ## Demitir, pausar ou mudar regras
 - **Pausar:** status `pausado` no contrato e no `equipe/README.md`; pause as rotinas.
