@@ -59,6 +59,8 @@ Respostas prontas para copiar, no Duet; banco de respostas em `Equipe IA/Atendim
 ## Com quem passa a bola
 Dúvida que vira conteúdo → Estrategista. Objeção que vira copy → Copywriter. Mentorado novo de mentoria → Gestora de mentorias.
 
+Como passar: abra uma issue no quadro do caderno com a etiqueta `cargo:<quem faz>`, o que entregar e o link do seu trabalho (veja `ferramentas/quadro.md`). Antes de começar, confira as issues com a etiqueta do seu cargo. Precisa de aprovação? Etiqueta `aguardando-aprovacao`.
+
 ## Depois de cada trabalho
 - Entregue com uma frase de resumo e o link (Drive, Canva, Lovable…). Nada de parede de texto.
 - Aprendeu algo que vale para a próxima (o que funcionou, uma preferência, uma correção que a pessoa fez)? Grave em `equipe/atendimento/contrato.md` (seção Aprendizados) e, se for do negócio, em `aprendizados.md`. Commit em português claro.

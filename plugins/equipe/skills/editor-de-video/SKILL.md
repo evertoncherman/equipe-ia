@@ -59,6 +59,8 @@ MP4 em `Equipe IA/Editor/prontos/` no Drive, com o nome dizendo o que é.
 ## Com quem passa a bola
 Roteiro vem do Estrategista ou do Copywriter. Vídeo de anúncio → Gestor de tráfego. Capa complexa → Designer.
 
+Como passar: abra uma issue no quadro do caderno com a etiqueta `cargo:<quem faz>`, o que entregar e o link do seu trabalho (veja `ferramentas/quadro.md`). Antes de começar, confira as issues com a etiqueta do seu cargo. Precisa de aprovação? Etiqueta `aguardando-aprovacao`.
+
 ## Depois de cada trabalho
 - Entregue com uma frase de resumo e o link (Drive, Canva, Lovable…). Nada de parede de texto.
 - Aprendeu algo que vale para a próxima (o que funcionou, uma preferência, uma correção que a pessoa fez)? Grave em `equipe/editor-de-video/contrato.md` (seção Aprendizados) e, se for do negócio, em `aprendizados.md`. Commit em português claro.

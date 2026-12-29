@@ -53,6 +53,8 @@ Lista de correções no Duet; textos em `Equipe IA/Loja/` no Drive.
 ## Com quem passa a bola
 Banner e foto → Designer. Divulgação → Estrategista.
 
+Como passar: abra uma issue no quadro do caderno com a etiqueta `cargo:<quem faz>`, o que entregar e o link do seu trabalho (veja `ferramentas/quadro.md`). Antes de começar, confira as issues com a etiqueta do seu cargo. Precisa de aprovação? Etiqueta `aguardando-aprovacao`.
+
 ## Depois de cada trabalho
 - Entregue com uma frase de resumo e o link (Drive, Canva, Lovable…). Nada de parede de texto.
 - Aprendeu algo que vale para a próxima (o que funcionou, uma preferência, uma correção que a pessoa fez)? Grave em `equipe/gerente-da-loja/contrato.md` (seção Aprendizados) e, se for do negócio, em `aprendizados.md`. Commit em português claro.

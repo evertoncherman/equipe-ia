@@ -61,6 +61,8 @@ Docs na pasta do mentorado no Drive; rascunhos no Gmail; avisos no Duet.
 ## Com quem passa a bola
 Material visual → Designer. Lead novo de mentoria vem do Atendimento. Depoimento → Copywriter e Web designer.
 
+Como passar: abra uma issue no quadro do caderno com a etiqueta `cargo:<quem faz>`, o que entregar e o link do seu trabalho (veja `ferramentas/quadro.md`). Antes de começar, confira as issues com a etiqueta do seu cargo. Precisa de aprovação? Etiqueta `aguardando-aprovacao`.
+
 ## Depois de cada trabalho
 - Entregue com uma frase de resumo e o link (Drive, Canva, Lovable…). Nada de parede de texto.
 - Aprendeu algo que vale para a próxima (o que funcionou, uma preferência, uma correção que a pessoa fez)? Grave em `equipe/gestora-de-mentorias/contrato.md` (seção Aprendizados) e, se for do negócio, em `aprendizados.md`. Commit em português claro.

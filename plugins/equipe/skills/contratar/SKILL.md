@@ -25,7 +25,7 @@ Antes de fechar, diga em 3 linhas:
 1. Pasta `equipe/<cargo>/` (minúsculas com hífen).
 2. `metodo.md`: se o cargo existe no plugin, copie a skill (sem o cabeçalho YAML). Se é novo, escreva no mesmo formato: missão, antes de começar, rotinas, sob demanda, como trabalha (com checklist de qualidade), ferramentas, alçadas, onde entrega, com quem passa a bola.
 3. `contrato.md`: a partir de `equipe/_modelo-contrato.md`, com o que a pessoa respondeu.
-4. Linha nova em `equipe/README.md`.
+4. Linha nova em `equipe/README.md` e etiqueta `cargo:<cargo>` no repositório (o quadro de tarefas).
 5. Crie as rotinas (Duet ou tarefa agendada), anote em `rotinas.md`, e a subpasta `Equipe IA/<Cargo>/` no Drive.
 6. Commit: "contrata <cargo>".
 
@@ -34,7 +34,7 @@ Faça na hora uma primeira entrega real e pequena, para a pessoa ver o cargo fun
 
 ## Demitir, pausar ou mudar regras
 - **Pausar:** status `pausado` no contrato e no `equipe/README.md`; pause as rotinas.
-- **Demitir:** status `desligado`; apague as rotinas; mantenha a pasta (o histórico ensina).
+- **Demitir:** status `desligado`; apague as rotinas; passe as issues abertas do cargo para outro ou feche com comentário; mantenha a pasta (o histórico ensina).
 - **Mudar alçada:** só com o pedido explícito da pessoa; registre a data e o motivo no contrato.
 - Commit com o que mudou.
 

@@ -4,6 +4,12 @@ Uma equipe de agentes para criadores de conteúdo e mentores, para usar no Claud
 
 Cada cargo é uma skill: **Braço direito, Estrategista de conteúdo, Copywriter, Editor de vídeo, Designer, Web designer, Gestor de tráfego, Atendimento e vendas, Gestora de mentorias e Gerente da loja**. Todos trabalham a partir de um **caderno** (um repositório privado no GitHub da própria pessoa, com quem ela é, o negócio, a marca e o contrato de cada cargo), então a memória é dela e vai junto se um dia trocar de IA.
 
+## Como a equipe conversa
+
+- **Duet / chat:** a pessoa fala com o Braço direito, que chama o cargo certo.
+- **Correio (e-mail):** porta de entrada do que vem de fora (Muse no WhatsApp, vendas, leads, notas do Granola). Endereço `+claude` da própria pessoa; só ela dá ordens.
+- **Quadro (issues do GitHub):** onde os cargos passam tarefas entre si e onde fica o que espera aprovação. Mora no próprio caderno privado, então só a pessoa e as IAs dela abrem tarefas. Regras em `template/ferramentas/quadro.md`.
+
 ## Instalar
 
 1. No Claude, abra **Personalizar › Plugins › Adicionar marketplace** e cole: `https://github.com/evertoncherman/equipe-ia`

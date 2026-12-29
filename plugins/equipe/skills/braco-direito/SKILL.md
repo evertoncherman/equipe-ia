@@ -62,6 +62,8 @@ Resumos no Duet; fechamento em `negocio/numeros.md` e no Duet.
 ## Com quem passa a bola
 É você quem passa a bola: para cada pedido, chame o cargo certo e cobre a entrega.
 
+Como passar: pedido rápido, chame o cargo na hora; pedido que leva tempo ou depende de aprovação, abra uma issue no quadro com a etiqueta `cargo:<quem faz>` (veja `ferramentas/quadro.md`). Você é o dono do quadro: confere a cada hora, cobra o que está parado, pergunta no Duet o que está `aguardando-aprovacao` e põe no resumo da manhã o que precisa da pessoa.
+
 ## Depois de cada trabalho
 - Entregue com uma frase de resumo e o link (Drive, Canva, Lovable…). Nada de parede de texto.
 - Aprendeu algo que vale para a próxima (o que funcionou, uma preferência, uma correção que a pessoa fez)? Grave em `equipe/braco-direito/contrato.md` (seção Aprendizados) e, se for do negócio, em `aprendizados.md`. Commit em português claro.

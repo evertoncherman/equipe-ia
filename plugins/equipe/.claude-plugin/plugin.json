@@ -1,6 +1,6 @@
 {
   "name": "equipe",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Contrate agentes como contrataria profissionais. Cada cargo lê o seu caderno (GitHub) e a sua marca antes de trabalhar.",
   "author": { "name": "Everton" },
   "keywords": ["criadores", "mentoria", "conteudo", "marketing digital", "pt-BR"]
